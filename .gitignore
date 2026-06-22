@@ -1,0 +1,8 @@
+# Build artifacts
+build/
+
+# macOS
+.DS_Store
+
+# Debug log written by the app at runtime
+/tmp/cutepaste-status.txt
